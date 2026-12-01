@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-1e63a7927e",
+  "kind": "api",
+  "topic": "Machine Learning",
+  "title": "WolframAlpha",
+  "summary": "Provides specific answers to questions using data and algorithms",
+  "url": "https://products.wolframalpha.com/api/",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-01",
+  "published": "",
+  "auth": "apiKey",
+  "https": "Yes",
+  "cors": "Unknown"
+ },
+ {
   "id": "api-bb72c461b7",
   "kind": "api",
   "topic": "Development",
