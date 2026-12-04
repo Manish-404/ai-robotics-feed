@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-1fb34902bc",
+  "kind": "api",
+  "topic": "Email",
+  "title": "Cloudmersive Validate",
+  "summary": "Validate email addresses, phone numbers, VAT numbers and domain names",
+  "url": "https://cloudmersive.com/validate-api",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-04",
+  "published": "",
+  "auth": "apiKey",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "api-1e63a7927e",
   "kind": "api",
   "topic": "Machine Learning",
