@@ -1,5 +1,41 @@
 [
  {
+  "id": "news-16b402df92",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Could AI be used to predict pregnancy complications?",
+  "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+  "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+  "source": "MIT News AI",
+  "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
+  "published": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "id": "news-977b13d55e",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+  "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars;…",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "source": "IEEE Spectrum AI",
+  "image": "https://spectrum.ieee.org/media-library/photo-of-giant-ads-for-anthropic-loom-over-people-sitting-on-steps-outside-in-times-square.jpg?id=68770548&width=980",
+  "published": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "id": "news-d40156bb9a",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+  "summary": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up…",
+  "url": "https://spectrum.ieee.org/telesurgery-stroke",
+  "source": "IEEE Spectrum Robotics",
+  "image": "https://spectrum.ieee.org/media-library/remedy-robotics-n1-prototype-console-lower-left-sits-ready-to-guide-a-catheter-through-blood-vessels-using-a-ct-scan-overlai.jpg?id=68671534&width=980",
+  "published": "2026-11-16",
+  "added": "2026-12-04"
+ },
+ {
   "id": "api-1fb34902bc",
   "kind": "api",
   "topic": "Email",
