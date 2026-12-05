@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-092fe85f5c",
+  "kind": "api",
+  "topic": "APILayer APIs",
+  "title": "Filesystem",
+  "summary": "Read/write local files",
+  "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-05",
+  "published": "",
+  "auth": "No",
+  "https": "`stdio`",
+  "cors": "–"
+ },
+ {
   "id": "news-16b402df92",
   "kind": "news",
   "topic": "ai",
