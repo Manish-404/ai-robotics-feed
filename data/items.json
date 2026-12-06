@@ -1,5 +1,41 @@
 [
  {
+  "id": "news-80433656c0",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "Video Friday: The Robot You’ll Want to Hug",
+  "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us…",
+  "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+  "source": "IEEE Spectrum Robotics",
+  "image": "https://spectrum.ieee.org/media-library/pink-robot-with-red-arms-sorting-jars-on-shelves-in-a-spice-shop.jpg?id=68826904&width=980",
+  "published": "2026-12-04",
+  "added": "2026-12-06"
+ },
+ {
+  "id": "news-cf55e81e5d",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Seeing the future with enterprise AI",
+  "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+  "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+  "source": "MIT News AI",
+  "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-Veeramachaneni.jpg?itok=mh5z4Hli",
+  "published": "2026-12-04",
+  "added": "2026-12-06"
+ },
+ {
+  "id": "news-cc1f9018dd",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "Google AI Blog",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+  "published": "2026-12-03",
+  "added": "2026-12-06"
+ },
+ {
   "id": "api-092fe85f5c",
   "kind": "api",
   "topic": "APILayer APIs",
