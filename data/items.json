@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-8e986a7030",
+  "kind": "api",
+  "topic": "Games & Comics",
+  "title": "GamerPower",
+  "summary": "Game Giveaways Tracker",
+  "url": "https://www.gamerpower.com/api-read",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-08",
+  "published": "",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "news-80433656c0",
   "kind": "news",
   "topic": "robotics",
