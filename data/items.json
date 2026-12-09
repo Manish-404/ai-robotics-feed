@@ -1,5 +1,41 @@
 [
  {
+  "id": "news-15d6d9db74",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+  "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in…",
+  "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+  "source": "The Robot Report",
+  "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/Nexus_Command_Center-featrured.jpg",
+  "published": "2026-12-09",
+  "added": "2026-12-09"
+ },
+ {
+  "id": "news-6beea87121",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "Google AI Blog",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+  "published": "2026-12-08",
+  "added": "2026-12-09"
+ },
+ {
+  "id": "news-2837e10885",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+  "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a…",
+  "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+  "source": "IEEE Spectrum Robotics",
+  "image": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=980",
+  "published": "2026-12-08",
+  "added": "2026-12-09"
+ },
+ {
   "id": "api-8e986a7030",
   "kind": "api",
   "topic": "Games & Comics",
