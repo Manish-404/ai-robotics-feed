@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-ec4e3588bd",
+  "kind": "api",
+  "topic": "Open Data",
+  "title": "RebateHub",
+  "summary": "Canadian home energy rebate, grant and loan programs with status, deadlines and official sources",
+  "url": "https://rebatehub.ca/data",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-10",
+  "published": "",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "news-15d6d9db74",
   "kind": "news",
   "topic": "robotics",
