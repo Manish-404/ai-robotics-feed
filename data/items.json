@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-c3f27ad286",
+  "kind": "api",
+  "topic": "Development",
+  "title": "GithubTrends",
+  "summary": "GitHub Trending repositories with star history and open-source alternatives to paid tools",
+  "url": "https://githubtrends.app/api/",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-11",
+  "published": "",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "api-ec4e3588bd",
   "kind": "api",
   "topic": "Open Data",
