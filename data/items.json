@@ -1,5 +1,41 @@
 [
  {
+  "id": "news-e7e142fa6c",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "The hidden data problem holding back physical AI",
+  "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+  "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+  "source": "The Robot Report",
+  "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/episode-274-featured.jpg",
+  "published": "2026-12-12",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "news-607c8c4371",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+  "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring…",
+  "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+  "source": "IEEE Spectrum AI",
+  "image": "https://spectrum.ieee.org/media-library/two-grids-of-multicolor-pixels-with-six-percent-of-their-patterns-matching-each-other.jpg?id=68899829&width=980",
+  "published": "2026-12-12",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "news-51f2b3cffc",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "summary": "",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face Blog",
+  "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+  "published": "2026-12-11",
+  "added": "2026-12-13"
+ },
+ {
   "id": "api-c3f27ad286",
   "kind": "api",
   "topic": "Development",
