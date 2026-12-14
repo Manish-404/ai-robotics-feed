@@ -1,5 +1,41 @@
 [
  {
+  "id": "news-2443fe47d4",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+  "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+  "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+  "source": "MIT News AI",
+  "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AlgoPilot-01-press.jpg?itok=1ZQNmnB0",
+  "published": "2026-12-10",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "news-347d71f1c4",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "summary": "",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face Blog",
+  "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+  "published": "2026-12-11",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "news-ad8ab30bcf",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "The Ups and Downs of Robot Sounds",
+  "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions…",
+  "url": "https://spectrum.ieee.org/robot-sounds",
+  "source": "IEEE Spectrum Robotics",
+  "image": "https://spectrum.ieee.org/media-library/pink-robotic-arm-reaching-toward-pixelated-speech-bubble-on-purple-background.jpg?id=68563172&width=980",
+  "published": "2026-12-05",
+  "added": "2026-12-14"
+ },
+ {
   "id": "news-e7e142fa6c",
   "kind": "news",
   "topic": "robotics",
