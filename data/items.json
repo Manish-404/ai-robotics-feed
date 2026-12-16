@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-59f71a5a78",
+  "kind": "api",
+  "topic": "Science & Math",
+  "title": "inspirehep.net",
+  "summary": "High Energy Physics info. system",
+  "url": "https://github.com/inspirehep/rest-api-doc",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-16",
+  "published": "",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown"
+ },
+ {
   "id": "news-2443fe47d4",
   "kind": "news",
   "topic": "ai",
