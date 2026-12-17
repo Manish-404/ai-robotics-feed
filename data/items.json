@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-92e69a20ce",
+  "kind": "api",
+  "topic": "Machine Learning",
+  "title": "GEN",
+  "summary": "Creative AI video engineer for ads, AI UGC and microdramas; free editor and social publishing",
+  "url": "https://gen.pro/docs#ai-agents",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-17",
+  "published": "",
+  "auth": "apiKey",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "api-59f71a5a78",
   "kind": "api",
   "topic": "Science & Math",
