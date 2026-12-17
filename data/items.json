@@ -1,5 +1,29 @@
 [
  {
+  "id": "news-f4110be563",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "summary": "",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "Hugging Face Blog",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+  "published": "2026-12-17",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "news-bf9c80cb95",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+  "summary": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and Apple co-founder Steve…",
+  "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+  "source": "IEEE Spectrum AI",
+  "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-computer-chip-glitching-against-a-dark-background-of-digital-static.jpg?id=68770359&width=980",
+  "published": "2026-12-17",
+  "added": "2026-12-17"
+ },
+ {
   "id": "api-92e69a20ce",
   "kind": "api",
   "topic": "Machine Learning",
