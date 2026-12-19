@@ -1,5 +1,17 @@
 [
  {
+  "id": "news-ab7ff3151f",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+  "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability…",
+  "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+  "source": "IEEE Spectrum Robotics",
+  "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=980",
+  "published": "2026-12-16",
+  "added": "2026-12-19"
+ },
+ {
   "id": "news-e86c773126",
   "kind": "news",
   "topic": "ai",
