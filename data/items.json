@@ -1,5 +1,17 @@
 [
  {
+  "id": "news-7cb98c2562",
+  "kind": "news",
+  "topic": "ai",
+  "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+  "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training…",
+  "url": "https://arxiv.org/abs/2612.39780",
+  "source": "arXiv cs.AI",
+  "image": "",
+  "published": "2026-12-26",
+  "added": "2026-12-26"
+ },
+ {
   "id": "news-ab7ff3151f",
   "kind": "news",
   "topic": "robotics",
