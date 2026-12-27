@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-c5166d322d",
+  "kind": "api",
+  "topic": "Personality",
+  "title": "Presagiora",
+  "summary": "Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish",
+  "url": "https://www.presagiora.com/en/developers",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-27",
+  "published": "",
+  "auth": "X-Mashape-Key",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "news-7cb98c2562",
   "kind": "news",
   "topic": "ai",
