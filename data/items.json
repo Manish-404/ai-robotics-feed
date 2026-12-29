@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-950e91f8f7",
+  "kind": "api",
+  "topic": "Health",
+  "title": "VerifiedDose",
+  "summary": "US GLP-1 telehealth prices, each with the date we read it on the provider's own page",
+  "url": "https://verifieddose.com/data/",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-29",
+  "published": "",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "news-cc057b0b83",
   "kind": "news",
   "topic": "robotics",
