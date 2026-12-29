@@ -1,5 +1,41 @@
 [
  {
+  "id": "news-cc057b0b83",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "10 most popular robotics stories of 2026",
+  "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
+  "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+  "source": "The Robot Report",
+  "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/TRR-2026-top-10.jpg",
+  "published": "2026-12-29",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "news-4489be778a",
+  "kind": "news",
+  "topic": "ai",
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "source": "Google AI Blog",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+  "published": "2026-12-28",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "news-e4f45ab82b",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+  "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the…",
+  "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+  "source": "IEEE Spectrum AI",
+  "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980",
+  "published": "2026-12-28",
+  "added": "2026-12-29"
+ },
+ {
   "id": "api-c5166d322d",
   "kind": "api",
   "topic": "Personality",
