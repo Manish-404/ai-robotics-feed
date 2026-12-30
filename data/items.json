@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-b20a13c7ca",
+  "kind": "api",
+  "topic": "Dictionaries",
+  "title": "Merriam-Webster",
+  "summary": "Dictionary and Thesaurus Data",
+  "url": "https://dictionaryapi.com/",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-30",
+  "published": "",
+  "auth": "apiKey",
+  "https": "Yes",
+  "cors": "Unknown"
+ },
+ {
   "id": "api-950e91f8f7",
   "kind": "api",
   "topic": "Health",
