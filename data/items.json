@@ -1,5 +1,20 @@
 [
  {
+  "id": "api-1b369c99d3",
+  "kind": "api",
+  "topic": "Authentication & Authorization",
+  "title": "SignOps",
+  "summary": "Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key",
+  "url": "https://signops.dev/docs/",
+  "source": "public-apis",
+  "image": "",
+  "added": "2026-12-31",
+  "published": "",
+  "auth": "apiKey",
+  "https": "Yes",
+  "cors": "Yes"
+ },
+ {
   "id": "news-a1a890e0b6",
   "kind": "news",
   "topic": "ai",
