@@ -1,5 +1,29 @@
 [
  {
+  "id": "news-a1a890e0b6",
+  "kind": "news",
+  "topic": "ai",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "summary": "",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "Hugging Face Blog",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+  "published": "2026-12-21",
+  "added": "2026-12-31"
+ },
+ {
+  "id": "news-e015b7a4c7",
+  "kind": "news",
+  "topic": "robotics",
+  "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+  "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for…",
+  "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+  "source": "The Robot Report",
+  "image": "https://www.therobotreport.com/wp-content/uploads/2026/12/anyware-robotics-Palletization-featured.jpg",
+  "published": "2026-12-31",
+  "added": "2026-12-31"
+ },
+ {
   "id": "api-b20a13c7ca",
   "kind": "api",
   "topic": "Dictionaries",
